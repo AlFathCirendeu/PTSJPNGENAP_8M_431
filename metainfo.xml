@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<presentation availableOffline="1" guid="E20262FD-1FB7-4364-AB7D-BDA35E4F9081" version="0">
+	<info>
+		<title>PTS Genap Jepang G8M</title>
+		<description/>
+	</info>
+	<files index="id32" thumbnail="id28" totalSize="3555368">
+		<file id="id0">data/apple-touch-icon.png</file>
+		<file id="id1">data/browsersupport.js</file>
+		<file id="id2">data/favicon.ico</file>
+		<file id="id3">data/fonts/fnt0.woff</file>
+		<file id="id4">data/fonts/fnt1.woff</file>
+		<file id="id5">data/fonts/fnt2.woff</file>
+		<file id="id6">data/fonts/fnt3.woff</file>
+		<file id="id7">data/fonts/fnt4.woff</file>
+		<file id="id8">data/fonts/fnt5.woff</file>
+		<file id="id9">data/fonts/fnt6.woff</file>
+		<file id="id10">data/html5-unsupported.html</file>
+		<file id="id11">data/images/img-00ba9008510b385b2ea7c3dfb6887a9c1bd73757.jpg</file>
+		<file id="id12">data/images/img-2727f3a7d39db557bfeaac2f6198eae01c05b84b.jpg</file>
+		<file id="id13">data/images/img-3e4b245ce88b02ad1bd52a9f6250d2214958caaf.jpg</file>
+		<file id="id14">data/images/img-909efd61a5c1b32679bc4a12594af9eb6d3e7c4e.jpg</file>
+		<file id="id15">data/images/img-9d39e2dadf1d40f0e2d739383f6a845dfbfcf155.jpg</file>
+		<file id="id16">data/images/img-a8659ad5e9b98919c144f3c733b6bb447c258e79.jpg</file>
+		<file id="id17">data/images/img-ac5c096b6af0adc69392a32909226d57d0caeae7.jpg</file>
+		<file id="id18">data/images/img-dea7dccb83a556dde242c31a2643a7f8620a3e9a.png</file>
+		<file id="id19">data/images/img-ebbb9e9addc0e95cc1cc376e60513f75ceb6a627.jpg</file>
+		<file id="id20">data/images/img-f176daf98371010a9530c565227f6db783cc9891.jpg</file>
+		<file id="id21">data/images/img-f5cdf58735069b6049f37456774d6492a9ae31d9.jpg</file>
+		<file id="id22">data/images/img-f68c858809d998de195657b2e9eac02ec6f35938.jpg</file>
+		<file id="id23">data/images/img-faa4de0f8d1c546bc8fe069996e5693ade4c1f7c.jpg</file>
+		<file id="id24">data/images/img-fb405a0ca96c35b16eef93409f9078f98e4bfebb.jpg</file>
+		<file id="id25">data/images/img-ff02f4e829c959bb505a15855c6788e9ecd1a720.jpg</file>
+		<file id="id26">data/ismplayer/app_store2x.png</file>
+		<file id="id27">data/ismplayer/play.svg</file>
+		<file id="id28">data/ismplayer/preview.png</file>
+		<file id="id29">data/ismplayer/style.css</file>
+		<file id="id30">data/ismplayer/style_mini.css</file>
+		<file id="id31">data/player.js</file>
+		<file id="id32">index.html</file>
+		<file id="id33">ismplayer.html</file>
+		<file id="id34">preview.png</file>
+	</files>
+</presentation>
+
